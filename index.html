@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shade — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 2em auto; padding: 0 1em; color: #2A1F4A; line-height: 1.6; }
+    h1 { color: #1A1F5C; }
+    h2 { color: #5B2A93; margin-top: 2em; }
+    a { color: #8E2DA0; }
+    .lang-toggle { text-align: right; margin-bottom: 1em; }
+    .lang-toggle a { margin-left: 1em; text-decoration: none; padding: 4px 10px; border: 1px solid #5B2A93; border-radius: 4px; }
+    .hidden { display: none; }
+    ul { padding-left: 1.4em; }
+  </style>
+</head>
+<body>
+  <div class="lang-toggle">
+    <a href="#tr" onclick="show('tr')">Türkçe</a>
+    <a href="#en" onclick="show('en')">English</a>
+  </div>
+
+  <div id="tr">
+    <h1>Shade — Gizlilik Politikası</h1>
+    <p><strong>Son güncelleme: 28 Nisan 2026</strong></p>
+    <p>Shade ("uygulama", "biz") gizliliğe önem verir. Bu politika, uygulamayı kullanırken hangi verilerin işlendiğini açıklar.</p>
+
+    <h2>Toplanan veriler</h2>
+    <p>Shade <strong>kişisel veri toplamaz, iletmez veya harici sunuculara göndermez</strong>. Uygulama internet bağlantısı kullanmaz.</p>
+    <p>Cihazda yerel olarak saklanan veriler:</p>
+    <ul>
+      <li>En iyi skor</li>
+      <li>Yarım kalan oyunun durumu</li>
+      <li>Ayar tercihleri (sayı toggle, ses toggle)</li>
+      <li>"İlk joker ipucu gösterildi mi" işareti</li>
+    </ul>
+    <p>Bu veriler yalnızca cihazınızdaki uygulama tarafından okunur. Uygulamayı sildiğinizde silinirler.</p>
+
+    <h2>Reklamlar</h2>
+    <p>Mevcut sürümde reklam yoktur. İleride reklam eklenirse, bu politika güncellenecek ve reklam ortağının (ör. Google AdMob) kendi gizlilik politikası geçerli olacaktır.</p>
+
+    <h2>Çocuklar</h2>
+    <p>Shade tüm yaş gruplarına uygundur. Çocuklardan kasten veri toplamaz.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorular için: <a href="mailto:berkalpdiner@gmail.com">berkalpdiner@gmail.com</a></p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama veya store açıklamasında duyururuz.</p>
+  </div>
+
+  <div id="en" class="hidden">
+    <h1>Shade — Privacy Policy</h1>
+    <p><strong>Last updated: April 28, 2026</strong></p>
+    <p>Shade ("the app", "we") cares about your privacy. This policy explains what data is processed when you use the app.</p>
+
+    <h2>Data we collect</h2>
+    <p>Shade does <strong>not</strong> collect personal data, send analytics to us, or transmit data to external servers. The app does not use the internet.</p>
+    <p>Data stored only on your device:</p>
+    <ul>
+      <li>Best score</li>
+      <li>In-progress game state</li>
+      <li>Settings (number visibility, sound on/off)</li>
+      <li>Whether the one-time joker hint was already shown</li>
+    </ul>
+    <p>This data is read only by the app on your device. It is removed if you uninstall the app.</p>
+
+    <h2>Advertising</h2>
+    <p>The current version has no ads. If ads are added later, this policy will be updated and the ad partner's policy (e.g. Google AdMob) will apply where relevant.</p>
+
+    <h2>Children</h2>
+    <p>Shade is suitable for all ages. We do not knowingly collect data from children.</p>
+
+    <h2>Contact</h2>
+    <p>For questions: <a href="mailto:berkalpdiner@gmail.com">berkalpdiner@gmail.com</a></p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy from time to time. Material changes will be noted in the app or store listing when practical.</p>
+  </div>
+
+  <script>
+    function show(lang) {
+      document.getElementById('tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+    }
+    if (location.hash === '#en') show('en');
+  </script>
+</body>
+</html>
